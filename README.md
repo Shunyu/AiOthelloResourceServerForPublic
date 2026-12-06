@@ -18,6 +18,6 @@ AI機能搭載オセロで、OAuth2.0対応のSpring Securityリソースサー�
 青色部分が利用するコンポーネント、灰色部分は利用しないコンポーネント
 <img width="2030" height="1077" alt="Androidアプリ（未ログイン時）" src="https://github.com/user-attachments/assets/cd7a1b4b-d6e6-4f1a-8962-fdecce9864f8" />
 
-# Androidアプリをインターフェースとして、Webアプリ（AIオセロ機能や対戦成績参照・更新機能を提供するWebAPI）を利用する際に使うコンポーネント（ログイン時）
+## Androidアプリをインターフェースとして、Webアプリ（AIオセロ機能や対戦成績参照・更新機能を提供するWebAPI）を利用する際に使うコンポーネント（ログイン時）
 青色部分が利用するコンポーネント、灰色部分は利用しないコンポーネント
 <img width="2030" height="1077" alt="Androidアプリ（ログイン時）" src="https://github.com/user-attachments/assets/1729c6cd-baeb-4dc8-b01a-4d6410c18daa" />
